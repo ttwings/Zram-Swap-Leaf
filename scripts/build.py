@@ -23,7 +23,7 @@ def build():
             entry.external_attr=(0o100755 if path.suffix=='.sh' else 0o100644)<<16
             archive.writestr(entry,data,compress_type=zipfile.ZIP_DEFLATED)
     checksum=hashlib.sha256(output.read_bytes()).hexdigest()
-    (output.parent/'SHA256SUMS').write_text(checksum+'  '+output.name+'\n',encoding='ascii')
+    (output.parent/'SHA256SUMS').write_bytes((checksum+'  '+output.name+'\n').encode('ascii'))
     print(output.name,output.stat().st_size,'bytes',checksum)
     return output
 
