@@ -1,0 +1,28 @@
+{
+  "id": "org.custom.zramtuner",
+  "name": "Zram Swap",
+  "icon": "res/icon.png",
+  "platform": "mlp1",
+  "pak_version": "0.2.0",
+  "min_jawaka_version": "0.0.1",
+  "service": {
+    "schema": 1,
+    "id": "org.custom.zramtuner",
+    "run": {
+      "path": "launch.sh",
+      "args": [
+        "service"
+      ]
+    },
+    "restart": "on-failure",
+    "default_enabled": false,
+    "stop_grace_ms": 15000,
+    "lifecycle": {
+      "game": "ignore",
+      "stop_on_storage_change": false,
+      "stop_on_suspend": false
+    }
+  },
+  "author": "custom",
+  "description": "Zram Swap 设置：查看实际状态、容量、用量和压缩占用，调整容量与算法；与 Leaf 服务开关及开机自启同步。"
+}
