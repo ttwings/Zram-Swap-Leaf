@@ -1,6 +1,8 @@
 # Zram Swap — English guide
 
-[中文](README.zh-CN.md) · [Overview](README.md) · [Install ZIP](dist/Zram-Swap-0.2.0-mlp1.zip?raw=1)
+[中文](README.zh-CN.md) · [Overview](README.md) · [Releases](https://github.com/ttwings/Zram-Swap-Leaf/releases/latest) · [Install ZIP](https://github.com/ttwings/Zram-Swap-Leaf/releases/download/v0.2.0/Zram-Swap-0.2.0-mlp1.zip)
+
+Download `Zram-Swap-0.2.0-mlp1.zip` from the release assets. GitHub's `Source code` archives are for development. `SHA256SUMS.txt` is also attached for verification.
 
 ![English settings on the handheld](docs/images/settings-en.png)
 

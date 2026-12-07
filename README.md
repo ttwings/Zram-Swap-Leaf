@@ -4,7 +4,7 @@
 
 **An on-device zram manager for MiniLoong Pocket 1 running Leaf. Inspect actual swap state, resize compressed swap, and use Leaf's service controls.**
 
-[中文说明](README.zh-CN.md) · [English guide](README.en.md) · [安装包 / Install ZIP](dist/Zram-Swap-0.2.0-mlp1.zip?raw=1)
+[中文说明](README.zh-CN.md) · [English guide](README.en.md) · [Release 下载页 / Downloads](https://github.com/ttwings/Zram-Swap-Leaf/releases/latest) · [安装包 / Install ZIP](https://github.com/ttwings/Zram-Swap-Leaf/releases/download/v0.2.0/Zram-Swap-0.2.0-mlp1.zip)
 
 <table>
 <tr><th>中文 / Chinese</th><th>English</th></tr>
@@ -29,6 +29,8 @@
 | 内存检查、操作互斥、失败回滚 | Memory preflight, serialized operations, and recovery on failure |
 
 ## 安装 / Install
+
+请下载 Release 的 `Zram-Swap-0.2.0-mlp1.zip`；`Source code` 是开发源码。 / Download `Zram-Swap-0.2.0-mlp1.zip` from the release assets; `Source code` archives are for development.
 
 1. 下载上面的安装 ZIP，解压到主卡根目录，合并 `Apps` 文件夹。 / Extract the install ZIP to the primary SD card root, merging `Apps`.
 2. 确认路径为 `Apps/mlp1/ZramTuner.pak/launch.sh`。 / Check that this path exists.

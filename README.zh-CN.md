@@ -1,6 +1,8 @@
 # Zram Swap — 中文说明
 
-[English](README.en.md) · [项目首页](README.md) · [下载安装包](dist/Zram-Swap-0.2.0-mlp1.zip?raw=1)
+[English](README.en.md) · [项目首页](README.md) · [Release 下载页](https://github.com/ttwings/Zram-Swap-Leaf/releases/latest) · [下载安装包](https://github.com/ttwings/Zram-Swap-Leaf/releases/download/v0.2.0/Zram-Swap-0.2.0-mlp1.zip)
+
+请下载 Release 附件中的 `Zram-Swap-0.2.0-mlp1.zip`。GitHub 自动生成的 `Source code` 是开发源码；另附 `SHA256SUMS.txt` 供校验。
 
 ![掌机上的中文设置页面](docs/images/settings-zh.png)
 
